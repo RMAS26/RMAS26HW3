@@ -2,7 +2,7 @@
 
 Upute: [UPUTE.md](UPUTE.md) · Instructions: [INSTRUCTIONS.md](INSTRUCTIONS.md)
 
-**Rok / Deadline:** 19.12.2026. 23:00
+**Rok / Deadline:** 19.12.2026. 23:59
 
 ---
 

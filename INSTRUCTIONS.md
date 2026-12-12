@@ -6,7 +6,7 @@ ViewModel, networking, Room, DataStore and Firebase in an app that "almost works
 |---------------------|---------------------------------------------------------------------------------------|
 | **Course:**         | Mobile Application and Services Development (RMAS), 2026/27                           |
 | **Published:**      | Saturday, 12 Dec 2026, 23:00                                                          |
-| **Deadline:**       | Saturday, 19 Dec 2026, 23:00 (last commit on the `main` branch)                       |
+| **Deadline:**       | Saturday, 19 Dec 2026, 23:59 (last commit on the `main` branch)                       |
 | **Defense:**        | in person, in a separate slot outside the lab (the slot is announced on Google Classroom) |
 
 The app's user interface is in Bosnian. Where these instructions mention a button or a message, the Bosnian text is given in quotes with the English meaning next to it, e.g. „Osvježi" (Refresh).

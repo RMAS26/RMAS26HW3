@@ -6,7 +6,7 @@ ViewModel, mreža, Room, DataStore i Firebase u aplikaciji koja „skoro radi"
 |---------------------|--------------------------------------------------------------------------------|
 | **Predmet:**        | Razvoj mobilnih aplikacija i servisa (RMAS), 2026/27                           |
 | **Objava:**         | subota, 12.12.2026. u 23:00                                                    |
-| **Rok za predaju:** | subota, 19.12.2026. u 23:00 (zadnji commit na `main` granu)                    |
+| **Rok za predaju:** | subota, 19.12.2026. u 23:59 (zadnji commit na `main` granu)                    |
 | **Odbrana:**        | uživo, u posebnom terminu van laba (termin se objavljuje na Google Classroomu) |
 
 ## 0. O čemu je ova zadaća
