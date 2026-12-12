@@ -38,7 +38,7 @@ Više korisnikovog unosa (troškovi u Firestoreu), keš kursne liste.
 | **A**   | Kud ćemo vikendom? – planer izleta | 4 + 6 na odbrani |
 | **B**   | Putni novčanik                     | 4 + 6 na odbrani |
 
-Dodijeljenu verziju upišite u `README.md` (polje `Verzija zadaće:`) i to uradite kao **prvi commit**. Zadaća urađena u verziji koja vam nije dodijeljena se ne boduje.
+Dodijeljenu verziju upišite u `README.md` (polje `Verzija zadaće / Version:`) i to uradite kao **prvi commit**. Zadaća urađena u verziji koja vam nije dodijeljena se ne boduje.
 
 Kako se aplikacija **treba** ponašati opisano je u pravilima i referentnim primjerima vaše verzije (poglavlje 6 ili 7). To je vaš jedini orijentir kad niste sigurni je li nešto greška. Ispravna aplikacija se ne objavljuje.
 
@@ -66,27 +66,18 @@ Zadaća koristi samo ono što je rađeno na predavanjima. Prije nego krenete, po
 
 Obje verzije imaju istu strukturu, kao na predavanjima:
 
-**API**Retrofit / HTTP
+```
+Compose ekran  (prikaz + događaji)
+      ↓ ↑
+ViewModel      (stanje ekrana)
+      ↓ ↑
+Repository     (mreža ili keš?)
+   ↓       ↓            ↓            ↓
+API        Room         DataStore    Firestore
+(Retrofit) (lokalni keš) (postavke)  (podaci korisnika)
 
-→
-
-**Repository**mreža ili keš?
-
-→
-
-**ViewModel**stanje ekrana
-
-→
-
-**Compose ekran**prikaz + događaji
-
-**Room**lokalni keš podataka s API-ja
-
-**DataStore**postavke ovog telefona
-
-**Firestore**podaci koje korisnik sam pravi
-
-**Firebase Auth**prijava emailom i lozinkom
+Firebase Auth: prijava emailom i lozinkom
+```
 
 Room, DataStore i Firestore koristi repository. Firebase Auth određuje čiji su podaci.
 
@@ -275,7 +266,7 @@ Današnje max temperature: Jahorina −2,5 · Neum 14,6 · Vlašić 3,0 · Bjela
 
 ## 7. Verzija B – Putni novčanik
 
-Na putovanju plaćate u eurima, forintama, frankama, dinarima… Na kraju niko ne zna koliko je stvarno potrošeno. Korisnik bilježi svaki trošak **u valuti u kojoj je platio**, a aplikacija sve preračunava u KM (ili EUR) po zadnjem kursu Evropske centralne banke i pokaže zbir, ukupno i po kategoriji.
+Na putovanju plaćate u eurima, forintama, frankama, funtama… Na kraju niko ne zna koliko je stvarno potrošeno. Korisnik bilježi svaki trošak **u valuti u kojoj je platio**, a aplikacija sve preračunava u KM (ili EUR) po zadnjem kursu Evropske centralne banke i pokaže zbir, ukupno i po kategoriji.
 
 ### 7.1 Ekrani
 
@@ -396,7 +387,7 @@ U repozitoriju (na `main` grani, do roka):
 
 - **Prvi commit:** upisano slovo verzije (A ili B) u `README.md`.
 - **Jedan commit po ispravci.** Poruka commita kaže koja je greška ispravljena, npr. `Greška 3: <kratak opis simptoma>`. Commit sadrži samo tu ispravku, bez usputnih promjena drugog koda.
-- U `README.md` za svaku grešku popunjena tabela. Odgovori su **vlastitim riječima**, 2–4 rečenice po polju.
+- U `README.md`: vaš plan testiranja (poglavlje 5.1) i za svaku grešku popunjena tabela. Odgovori su **vlastitim riječima**, 2–4 rečenice po polju.
 
 ### 8.1 Tabela u README-u
 
